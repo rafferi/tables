@@ -1,4 +1,4 @@
-мини-аналог Google таблиц.https://github.com/rafferi/tables/tree/main
+мини-аналог Google таблиц.
 
 Функциональность
 
